@@ -75,13 +75,29 @@ data class DeviceModel(
             ProductID(0x2717, 0x506F), "Redmi Buds 5 Pro Gaming",
             equalizerModes = setOf(Default, VocalEnhance, BassBoost, TrebleBoost, Custom)
         )
+        val REDMI_BUDS_5_INDIA = DeviceModel(
+            ProductID(0x2717, 0x5087), "Redmi Buds 5",
+            equalizerModes = setOf(Default, VocalEnhance, BassBoost, TrebleBoost)
+        )
+        val REDMI_BUDS_5_PRO_ALT = DeviceModel(
+            ProductID(0x2717, 0x507E), "Redmi Buds 5 Pro",
+            equalizerModes = setOf(Default, VocalEnhance, BassBoost, TrebleBoost, Custom)
+        )
+        val REDMI_BUDS_5C_INDIA = DeviceModel(
+            ProductID(0x2717, 0x508C), "Redmi Buds 5C",
+            equalizerModes = setOf(Default, VocalEnhance, BassBoost, TrebleBoost, Custom)
+        )
         val REDMI_BUDS_6 = DeviceModel(
             ProductID(0x2717, 0x509F), "Redmi Buds 6",
-            equalizerModes = setOf(Default, VocalEnhance, BassBoost, TrebleBoost)
+            equalizerModes = setOf(Default, VocalEnhance, BassBoost, TrebleBoost, Custom)
         )
         val REDMI_BUDS_6_GLOBAL = DeviceModel(
             ProductID(0x2717, 0x50A0), "Redmi Buds 6",
-            equalizerModes = setOf(Default, VocalEnhance, BassBoost, TrebleBoost)
+            equalizerModes = setOf(Default, VocalEnhance, BassBoost, TrebleBoost, Custom)
+        )
+        val REDMI_BUDS_6_INDIA = DeviceModel(
+            ProductID(0x2717, 0x50A7), "Redmi Buds 6",
+            equalizerModes = setOf(Default, VocalEnhance, BassBoost, TrebleBoost, Custom)
         )
         val REDMI_BUDS_6_ACTIVE = DeviceModel(
             ProductID(0x2717, 0x5088), "Redmi Buds 6 活力版",
@@ -153,6 +169,12 @@ data class DeviceModel(
                 VocalEnhance, BassBoost, TrebleBoost, VolumeBoost, Custom, BalancedListening
             )
         )
+        val REDMI_BUDS_8_GLOBAL = DeviceModel(
+            ProductID(0x2717, 0x50F3), "REDMI Buds 8",
+            equalizerModes = setOf(
+                VocalEnhance, BassBoost, TrebleBoost, VolumeBoost, Custom, BalancedListening
+            )
+        )
         val REDMI_BUDS_8_PRO = DeviceModel(
             ProductID(0x2717, 0x50E3), "REDMI Buds 8 Pro",
             equalizerModes = setOf(Default, VocalEnhance, BassBoost, TrebleBoost, Custom)
@@ -166,10 +188,34 @@ data class DeviceModel(
             equalizerModes = setOf(Default, VocalEnhance, BassBoost, TrebleBoost, VolumeBoost)
         )
 
+        val REDMI_CLIP_NEO = DeviceModel(
+            ProductID(0x2717, 0x511E), "REDMI Clip Neo"
+        )
+        val REDMI_HEADPHONES_NEO = DeviceModel(
+            ProductID(0x2717, 0x50FB), "REDMI 头戴降噪耳机",
+            equalizerModes = setOf(
+                VocalEnhance, BassBoost, TrebleBoost, Custom, BalancedListening
+            )
+        )
+        val REDMI_HEADPHONES_NEO_GLOBAL = DeviceModel(
+            ProductID(0x2717, 0x50F0), "REDMI Headphones Neo",
+            equalizerModes = setOf(
+                VocalEnhance, BassBoost, TrebleBoost, Custom, BalancedListening
+            )
+        )
+
+        // --- POCO Series ---
+        val POCO_BUDS_X1 = DeviceModel(
+            ProductID(0x2717, 0x508D), "POCO Buds X1"
+        )
+
         // --- Xiaomi Series ---
         val XIAOMI_AIR4_SE = DeviceModel(
             ProductID(0x2717, 0x509C), "Xiaomi Air4 SE",
             equalizerModes = setOf(Default, VocalEnhance, BassBoost, TrebleBoost, VolumeBoost)
+        )
+        val XIAOMI_AIR_5 = DeviceModel(
+            ProductID(0x2717, 0x5113), "Xiaomi Air 5"
         )
         val XIAOMI_BUDS_3 = DeviceModel(
             ProductID(0x2717, 0x5026), "Xiaomi Buds 3"
@@ -202,18 +248,21 @@ data class DeviceModel(
             )
         )
         val XIAOMI_BUDS_4_PRO_GLOBAL = DeviceModel(
-            ProductID(0x2717, 0x503B), "Xiaomi Buds 4 Pro"
+            ProductID(0x2717, 0x503B), "Xiaomi Buds 4 Pro",
+            equalizerModes = setOf(
+                Default, VocalEnhance, BassBoost, TrebleBoost, Classic, Legendary
+            )
         )
         val XIAOMI_BUDS_5 = DeviceModel(
             ProductID(0x2717, 0x5081), "Xiaomi Buds 5",
             equalizerModes = setOf(
-                Default, VocalEnhance, TrebleBoost, Custom, Classic, SoothingBoost
+                Default, VocalEnhance, TrebleBoost, Custom, Classic, SoothingBoost, Harman
             )
         )
         val XIAOMI_BUDS_5_GLOBAL = DeviceModel(
             ProductID(0x2717, 0x5082), "Xiaomi Buds 5",
             equalizerModes = setOf(
-                Default, VocalEnhance, TrebleBoost, Custom, Classic, SoothingBoost
+                Default, VocalEnhance, TrebleBoost, Custom, Classic, SoothingBoost, Harman
             )
         )
         val XIAOMI_BUDS_5_PRO = DeviceModel(
@@ -246,6 +295,19 @@ data class DeviceModel(
                 VocalEnhance, TrebleBoost, Custom, SoothingBoost, Harman, HarmanMaster,
                 BalancedListening
             )
+        )
+        val XIAOMI_BUDS_6_GLOBAL = DeviceModel(
+            ProductID(0x2717, 0x50EB), "Xiaomi Buds 6",
+            equalizerModes = setOf(
+                VocalEnhance, TrebleBoost, Custom, SoothingBoost, Harman, HarmanMaster,
+                BalancedListening
+            )
+        )
+        val XIAOMI_CLIP = DeviceModel(
+            ProductID(0x2717, 0x50DB), "Xiaomi Clip"
+        )
+        val XIAOMI_CLIP_GLOBAL = DeviceModel(
+            ProductID(0x2717, 0x50DC), "Xiaomi Clip"
         )
         val XIAOMI_OPEN_WEAR = DeviceModel(
             ProductID(0x2717, 0x507F), "Xiaomi 开放式耳机",
@@ -288,10 +350,11 @@ data class DeviceModel(
         val REDMI_BUDS_5_SERIES = setOf(
             REDMI_BUDS_5, REDMI_BUDS_5_GLOBAL,
             REDMI_BUDS_5_AAPE,
-            REDMI_BUDS_5_PRO, REDMI_BUDS_5_PRO_GLOBAL, REDMI_BUDS_5_PRO_GAMING
+            REDMI_BUDS_5_PRO, REDMI_BUDS_5_PRO_GLOBAL, REDMI_BUDS_5_PRO_GAMING,
+            REDMI_BUDS_5_INDIA, REDMI_BUDS_5_PRO_ALT, REDMI_BUDS_5C_INDIA
         )
         val REDMI_BUDS_6_SERIES = setOf(
-            REDMI_BUDS_6, REDMI_BUDS_6_GLOBAL,
+            REDMI_BUDS_6, REDMI_BUDS_6_GLOBAL, REDMI_BUDS_6_INDIA,
             REDMI_BUDS_6_ACTIVE, REDMI_BUDS_6_ACTIVE_GLOBAL,
             REDMI_BUDS_6_LITE, REDMI_BUDS_6_LITE_GLOBAL,
             REDMI_BUDS_6S,
@@ -304,15 +367,25 @@ data class DeviceModel(
         val REDMI_BUDS_8_SERIES = setOf(
             REDMI_BUDS_8_ACTIVE, REDMI_BUDS_8_ACTIVE_GLOBAL,
             REDMI_BUDS_8_LITE, REDMI_BUDS_8_LITE_GLOBAL,
-            REDMI_BUDS_8,
+            REDMI_BUDS_8, REDMI_BUDS_8_GLOBAL,
             REDMI_BUDS_8_PRO, REDMI_BUDS_8_PRO_GLOBAL
         )
         val REDMI_BUDS_SE_SERIES = setOf(
             REDMI_BUDS_SE
         )
+        val REDMI_CLIP_SERIES = setOf(
+            REDMI_CLIP_NEO
+        )
+        val REDMI_HEADPHONES_SERIES = setOf(
+            REDMI_HEADPHONES_NEO, REDMI_HEADPHONES_NEO_GLOBAL
+        )
+
+        val POCO_SERIES = setOf(
+            POCO_BUDS_X1
+        )
 
         val XIAOMI_AIR_SERIES = setOf(
-            XIAOMI_AIR4_SE
+            XIAOMI_AIR4_SE, XIAOMI_AIR_5
         )
         val XIAOMI_BUDS_3_SERIES = setOf(
             XIAOMI_BUDS_3, XIAOMI_BUDS_3_GLOBAL,
@@ -330,12 +403,13 @@ data class DeviceModel(
             XIAOMI_BUDS_5_PRO_WIFI, XIAOMI_BUDS_5_PRO_WIFI_GLOBAL
         )
         val XIAOMI_BUDS_6_SERIES = setOf(
-            XIAOMI_BUDS_6
+            XIAOMI_BUDS_6, XIAOMI_BUDS_6_GLOBAL
         )
         val XIAOMI_SPECIALTY_SERIES = setOf(
             XIAOMI_OPEN_WEAR, XIAOMI_OPEN_WEAR_GLOBAL,
             XIAOMI_OPEN_WEAR_PRO, XIAOMI_OPEN_WEAR_PRO_GLOBAL,
-            XIAOMI_BONE_CONDUCTION_2
+            XIAOMI_BONE_CONDUCTION_2,
+            XIAOMI_CLIP, XIAOMI_CLIP_GLOBAL
         )
 
         val REDMI_SERIES = REDMI_AIRDOTS_SERIES +
@@ -345,7 +419,9 @@ data class DeviceModel(
                 REDMI_BUDS_6_SERIES +
                 REDMI_BUDS_7_SERIES +
                 REDMI_BUDS_8_SERIES +
-                REDMI_BUDS_SE_SERIES
+                REDMI_BUDS_SE_SERIES +
+                REDMI_CLIP_SERIES +
+                REDMI_HEADPHONES_SERIES
 
         val XIAOMI_SERIES = XIAOMI_AIR_SERIES +
                 XIAOMI_BUDS_3_SERIES +
@@ -354,7 +430,7 @@ data class DeviceModel(
                 XIAOMI_BUDS_6_SERIES +
                 XIAOMI_SPECIALTY_SERIES
 
-        val MODELS = REDMI_SERIES + XIAOMI_SERIES
+        val MODELS = REDMI_SERIES + POCO_SERIES + XIAOMI_SERIES
         private val ID_TO_MODEL_MAP = MODELS.associateBy { it.id }
 
         fun from(id: ProductID) = ID_TO_MODEL_MAP[id]
